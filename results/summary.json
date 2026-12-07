@@ -1,0 +1,71 @@
+[
+  {
+    "scroll": "PHerc0139",
+    "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/",
+    "source_sha256": {
+      "x.tif": "d827a5d2e51035c91da74b5fba4fea55c9df9d8f58c6ec7f534d6012ee2f7b69",
+      "y.tif": "41f1df324572b68450f4da92dcd4598844f602982f1965e5bea67e6de080d664",
+      "z.tif": "b61f8bbcd9cb538f43cd72678fd4d38a25cc1643daa4bcfdd7f2e9954f9a1e81",
+      "meta.json": "11752e63185cc6bc8842cf6f4d7aef84a7e3ec7b0b4eb5c10bf99842e7cd8dda"
+    },
+    "shape": [
+      291,
+      262
+    ],
+    "observed_vertices": 63503,
+    "filled_native_vertices": 0,
+    "native_holes_filled": 0,
+    "patch_count": 36,
+    "thin_wins": 33,
+    "median_rmse": {
+      "thin": 1.032097,
+      "harmonic": 1.8753965
+    }
+  },
+  {
+    "scroll": "PHerc1667",
+    "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/mesh/20240304141531-on-20231117161658-7.91um.tifxyz/",
+    "source_sha256": {
+      "x.tif": "eb67d23084ce168abcefeee8db84cea0b34bb09168aabf9a19df5e814afbfe62",
+      "y.tif": "c3b51afed8e06934b83075108b8d9e6db5357636c1e1846a21312353b83b7cd2",
+      "z.tif": "6014104c90eb496bf1194f7f2509f33f9dc89381cff757d3cc6318a627d80dd4",
+      "meta.json": "b61d026c76d644d5a90d75fd4c87f0e929c13baf0b8675a7b0dd49616c20fca4"
+    },
+    "shape": [
+      634,
+      1217
+    ],
+    "observed_vertices": 728218,
+    "filled_native_vertices": 5,
+    "native_holes_filled": 2,
+    "patch_count": 36,
+    "thin_wins": 29,
+    "median_rmse": {
+      "thin": 1.961445,
+      "harmonic": 3.5328055000000003
+    }
+  },
+  {
+    "scroll": "PHerc0172",
+    "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0172/segments/20250917143559-w062_20250917143559205_flatboi/mesh/20250917143559-on-20241024131839-7.91um.tifxyz/",
+    "source_sha256": {
+      "x.tif": "168f56c764abebc19187d0d3d66685656b363b8d6c80bb2a2801c91bdfea65bb",
+      "y.tif": "9b6e593ea75a002e8f4040439cd8a8d84714ce3f09eecaf616ea0a6c7cef41d1",
+      "z.tif": "219da1710b41f818d14a6d89539745baaf70c2f93d7f815c8fc3f1c36312c943",
+      "meta.json": "ae988c7aff27df348cde06b3b1623f7d010a3c7e3846fdefc8dd985862df1854"
+    },
+    "shape": [
+      630,
+      687
+    ],
+    "observed_vertices": 386732,
+    "filled_native_vertices": 1,
+    "native_holes_filled": 1,
+    "patch_count": 36,
+    "thin_wins": 33,
+    "median_rmse": {
+      "thin": 1.0053035000000001,
+      "harmonic": 2.104904
+    }
+  }
+]
